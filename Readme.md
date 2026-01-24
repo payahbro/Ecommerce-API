@@ -34,9 +34,9 @@ A RESTful API for e-commerce platform built with Go, using PostgreSQL as the dat
 ### Products
 - GET /api/products - Get all products
 - GET /api/products/:id - Get product by ID
-- POST /api/products - Create product (protected)
-- PUT /api/products/:id - Update product (protected)
-- DELETE /api/products/:id - Delete product (protected)
+- POST /api/products - Create product 
+- PUT /api/products/:id - Update product 
+- DELETE /api/products/:id - Delete product 
 
 ### Cart
 - GET /api/cart - Get user's cart
